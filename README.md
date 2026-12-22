@@ -20,6 +20,7 @@
 - ✏️ Edit existing notes.
 - 🗑️ Delete notes.
 - 🔍 Search notes easily.
+- 📄 View note details.
 - 💾 Store notes locally using SQLite.
 - 📶 Works completely offline.
 - 🌐 Arabic interface with RTL support.
@@ -37,25 +38,27 @@
 ## 📂 Project Structure
 
 ```text
-lib/
-├── Screens/
-│   ├── database/
-│   │   └── database.dart
-│   ├── add_note_screen.dart
-│   ├── home_screen.dart
-│   └── note_details_screen.dart
-├── theame/
-│   └── app_theame.dart
-├── widgets/
-│   ├── empty_notes.dart
-│   ├── home_header.dart
-│   ├── note_card.dart
-│   ├── note_text_field.dart
-│   └── search_field.dart
+notes_application/
+├── lib/
+│   ├── Screens/
+│   │   ├── database/
+│   │   │   └── database.dart
+│   │   ├── add_note_screen.dart
+│   │   ├── home_screen.dart
+│   │   └── note_details_screen.dart
+│   ├── theame/
+│   │   └── app_theame.dart
+│   ├── widgets/
+│   │   ├── empty_notes.dart
+│   │   ├── home_header.dart
+│   │   ├── note_card.dart
+│   │   ├── note_text_field.dart
+│   │   └── search_field.dart
+│   └── main.dart
 ├── screenshots/
 │   ├── home.png
 │   └── add_note.png
-└── main.dart
+└── pubspec.yaml
 ```
 
 ## 🚀 Getting Started
