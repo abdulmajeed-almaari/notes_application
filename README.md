@@ -9,9 +9,9 @@
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="screenshots/home.png" width="300" alt="Home Screen">
+  <img src="lib/screenshots/home.png" width="300" alt="Home Screen">
   &nbsp;&nbsp;&nbsp;
-  <img src="screenshots/add_note.png" width="300" alt="Add Note Screen">
+  <img src="lib/screenshots/add_note.png" width="300" alt="Add Note Screen">
 </p>
 
 ## ✨ Features
