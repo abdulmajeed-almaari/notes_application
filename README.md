@@ -1,4 +1,4 @@
- # 📝 Notes App
+# 📝 Notes App
 
 A Flutter notes application with local database storage using SQLite (sqflite). Save your ideas, memories, and tasks in one place with search, add, edit, and delete features.
 
@@ -32,18 +32,60 @@ A Flutter notes application with local database storage using SQLite (sqflite). 
 
 ```text
 lib/
-  ├── Screens/
-  │   ├── database/
-  │   │   └── database.dart
-  │   ├── add_note_screen.dart
-  │   ├── home_screen.dart
-  │   └── note_details_screen.dart
-  ├── theame/
-  │   └── app_theame.dart
-  ├── widgets/
-  │   ├── empty_notes.dart
-  │   ├── home_header.dart
-  │   ├── note_card.dart
-  │   ├── note_text_field.dart
-  │   └── search_field.dart
-  └── main.dart
+├── Screens/
+│   ├── database/
+│   │   └── database.dart
+│   ├── add_note_screen.dart
+│   ├── home_screen.dart
+│   └── note_details_screen.dart
+├── theme/
+│   └── app_theme.dart
+├── widgets/
+│   ├── empty_notes.dart
+│   ├── home_header.dart
+│   ├── note_card.dart
+│   ├── note_text_field.dart
+│   └── search_field.dart
+└── main.dart
+```
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/abdulmajeed-almaari/notes_application.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd notes_application
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## 📌 Application Details
+
+This project was developed to practice Flutter application development, local database management with sqflite, CRUD operations, and clean code organization using separated screens, widgets, themes, and database services.
+
+## 👨‍💻 Developer
+
+**Abdulmajeed Al-Maari**
+
+- GitHub: https://github.com/abdulmajeed-almaari
+- LinkedIn: https://www.linkedin.com/in/abdulmajeed-al-maari-7135573b9/
+
+---
+
+⭐ If you find this project useful, feel free to star the repository!
