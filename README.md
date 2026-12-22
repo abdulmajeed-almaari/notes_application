@@ -9,9 +9,9 @@
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="lib/screenshots/home.png" width="300" alt="Home Screen">
+  <img src="screenshorts/home.png" width="300" alt="Home Screen">
   &nbsp;&nbsp;&nbsp;
-  <img src="lib/screenshots/add_note.png" width="300" alt="Add Note Screen">
+  <img src="screenshorts/add_note.png" width="300" alt="Add Note Screen">
 </p>
 
 ## ✨ Features
@@ -55,7 +55,7 @@ notes_application/
 │   │   ├── note_text_field.dart
 │   │   └── search_field.dart
 │   └── main.dart
-├── screenshots/
+├── screenshorts/
 │   ├── home.png
 │   └── add_note.png
 └── pubspec.yaml
